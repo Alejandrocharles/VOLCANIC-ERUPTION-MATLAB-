@@ -1,24 +1,19 @@
-# VOLCANIC-ERUPTION-MATLAB-
-Created a program using Matlab that simulates the launch of rocks during a volcanic eruption applying the laws of physics.
+# Volcanic Projectile Simulation — MATLAB
 
-Simulate a volcanic eruption with and without air resistance. This project features a graphical user interface to input volcano parameters, such as initial velocity, height, angle, and rock diameter.
+Computational physics coursework visualizing the trajectory of an idealized rock ejected from a volcano, with and without air resistance.
 
-## Using the User Interface
+## Inputs
 
-1. Launch the simulation with MATLAB.
+- Initial velocity and height
+- Launch angle
+- Rock diameter
 
-2. Enter the following parameters in the user interface:
-   - Initial velocity (m/s)
-   - Initial height (m)
-   - Launch angle (degrees)
-   - Rock diameter (m)
+## Run
 
-3. Click the "Iniciar Simulación" (Start Simulation) button to begin the eruption simulation.
+Open and execute `VOLCANIC_ERUPTION.m` in MATLAB, enter the model parameters, then select **Iniciar Simulación**.
 
-## Simulation Details
+The script visualizes the trajectory using a comet plot and explores the effects of drag and gravity.
 
-The simulation calculates the trajectory of a rock ejected from a volcano. It considers factors like gravity, air resistance, and the physical characteristics of the volcano. The rock's path is displayed in a comet plot.
+**Concepts:** projectile motion, numerical simulation, drag and graphical interfaces.
 
-## Built With
-- MATLAB
-
+This is a simplified educational model, not a volcanic hazard forecasting tool.
